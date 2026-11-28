@@ -5,12 +5,12 @@ Overview
 --------
 
 DS.Iridium9603.Uxs.Vehicle is a companion-computer subsystem that provides
-bidirectional MAVLink communication with DS.Iridium9603.Uxs.Control over 
+bidirectional MAVLink communication with DS.Iridium9603.Uxs.Control over
 an Iridium Short Burst Data (SBD) link.
 
-DS.Iridium9603.Uxs.Vehicle enables ArduPilot to transmit HIGH_LATENCY2
-messages and receive MAVLink commands from QGroundControl using 
-RockBLOCK9603-to-RockBLOCK9603 direct messaging.
+DS.Iridium9603.Uxs.Vehicle enables bidirectional MAVLink communication
+between ArduPilot and QGroundControl using RockBLOCK9603-to-RockBLOCK9603
+direct messaging.
 
 -------------------------------------------------------------------------------
 
@@ -18,8 +18,9 @@ Features
 --------
 
 - Bidirectional MAVLink communication.
-- HIGH_LATENCY2 telemetry transmission.
-- Iridium SBD satellite communication.
+- Iridium Short Burst Data (SBD) communication.
+- Automatic message retransmission.
+- Telemetry logging.
 
 -------------------------------------------------------------------------------
 
@@ -40,9 +41,8 @@ Communication Flow
         v
     QGroundControl
 
-Communication is bidirectional. ArduPilot transmits HIGH_LATENCY2 messages
-to QGroundControl at a configured interval, while QGroundControl sends 
-MAVLink commands to ArduPilot.
+Communication is bidirectional. ArduPilot transmits MAVLink messages to
+QGroundControl, while QGroundControl sends MAVLink commands to ArduPilot.
 
 -------------------------------------------------------------------------------
 
