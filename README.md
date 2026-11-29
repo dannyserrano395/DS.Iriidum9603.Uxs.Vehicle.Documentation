@@ -6,7 +6,7 @@ Overview
 
 DS.Iridium9603.Uxs.Vehicle is a companion-computer subsystem that provides
 bidirectional MAVLink communication with DS.Iridium9603.Uxs.Control over
-an Iridium Short Burst Data (SBD) link.
+an Iridium Short Burst Data (SBD) datalink.
 
 DS.Iridium9603.Uxs.Vehicle enables bidirectional MAVLink communication
 between ArduPilot and QGroundControl using RockBLOCK9603-to-RockBLOCK9603
