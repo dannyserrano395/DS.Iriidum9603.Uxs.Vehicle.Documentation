@@ -176,8 +176,6 @@ Connections include:
 - ARK 4IN1 ESC CONS through MR30 connectors.
 - Master Airscrew 6 x 3.2 propellers through mechanical connections.
 
-Each motor is mounted to the 3DR Quad Zero airframe.
-
 -------------------------------------------------------------------------------
 
 ARK TESEO GPS
